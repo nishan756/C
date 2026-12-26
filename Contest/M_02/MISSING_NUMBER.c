@@ -1,6 +1,6 @@
-#include<stdio.h>
+#include <stdio.h>
 
-int present_arr[20001];
+int arr[200001];
 
 int main() {
 
@@ -14,16 +14,13 @@ int main() {
 
         scanf("%d", &present);
 
-        present_arr[present] = 1;
+        arr[present] = 1;
     }
 
-    for(int i = 1; i <= n; i++){
+    for(int j = 1; j <= n; j++){
 
-        if(present_arr[i] == 0){
-
-            printf("%d\n", i);
+        if(arr[j] == 0){
+            printf("%d\n", j);
         }
     }
-
-    return 0;
 }
